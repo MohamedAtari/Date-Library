@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Date Library/Date Library.vcxproj" Id="89522676-a637-4917-a0bc-37adc0ef47bb" />
+</Solution>
